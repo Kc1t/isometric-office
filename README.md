@@ -1,5 +1,11 @@
 # isometric-office
 
+[![Criei um Escritório 3D pros Meus Agentes de IA com o Claude Fable 5.2](https://i.ytimg.com/vi/21ZjZJu3ZHo/hqdefault.jpg)](https://www.youtube.com/watch?v=21ZjZJu3ZHo)
+
+**Video:** [Criei um Escritório 3D pros Meus Agentes de IA com o Claude Fable 5.2](https://www.youtube.com/watch?v=21ZjZJu3ZHo) (in Portuguese)
+
+by Kauã Miguel · [kc1t.com](https://kc1t.com) · [YouTube @kc_1t](https://www.youtube.com/@kc_1t)
+
 An isometric 3D office (three.js) where every Claude Code agent becomes a robot at its own desk. The room grows as agents join.
 
 ## Run
